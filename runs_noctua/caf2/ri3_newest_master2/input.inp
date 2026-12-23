@@ -43,7 +43,6 @@
   &PROPERTIES
     &BANDSTRUCTURE
       &GW
-        REGULARIZATION_RI 1.0E-8
         &RI_RS
           &AUTO_RI
           &END AUTO_RI
